@@ -1,0 +1,25 @@
+body {
+  background-color: rgb(47, 2, 61);
+}
+
+.video {
+  border-radius: 12px;
+  width: 340px;
+}
+
+.card-poesia {
+  background-color: white;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 20px;
+  text-align: center;
+  justify-content: center;
+  background-color: rgb(70, 5, 70);
+  color: white;
+  border: 1px solid white;
+}
+
+.img {
+  width: 200px;
+  border-radius: 12px;
+}
